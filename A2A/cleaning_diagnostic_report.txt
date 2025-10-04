@@ -1,0 +1,21 @@
+CLEANING & AUGMENTATION DIAGNOSTIC REPORT
+================================================================================
+
+               Stage  Rows  Columns  Numeric Missing %  Inf Values
+           0_Initial  1738     1877     1876     22.99         498
+  1_After_NaN_filter  1738     1446     1445      0.03         498
+  2_After_imputation  1738     1446     1445      0.00         498
+       3_After_RDKit  1738     1454     1453      0.00         498
+4_After_fingerprints  1738     3502     3501      0.00         498
+5_After_inf_handling  1738     3502     3501      0.00           0
+               Final  1738     2481     2480      0.00           0
+
+================================================================================
+FEATURE REDUCTION PIPELINE
+================================================================================
+Initial features: 1877
+After NaN filter: 1446
+After variance filter: -494
+After correlation filter: -458
+After weak correlation filter: -69
+Final features: 2479

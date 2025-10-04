@@ -1,0 +1,18 @@
+{
+  "baseline_r2_test": 0.43178101724711626,
+  "baseline_rmse": 0.9248825611719892,
+  "baseline_oob_r2": 0.4429247806226312,
+  "cv_mean_r2": 0.43586320339866963,
+  "cv_std_r2": 0.04652892256049796,
+  "best_r2_test": 0.43344552060390873,
+  "best_rmse": 0.9235269225586751,
+  "best_oob_r2": 0.45321744574138845,
+  "best_params": {
+    "max_depth": 49,
+    "max_features": 0.3648330757940385,
+    "max_samples": 0.7806217129238506,
+    "min_samples_leaf": 3,
+    "min_samples_split": 6,
+    "n_estimators": 1442
+  }
+}

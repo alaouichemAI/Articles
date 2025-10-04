@@ -1,0 +1,46 @@
+======================================================================
+📊 COMPREHENSIVE QSAR MODEL PERFORMANCE METRICS
+======================================================================
+
+🎯 PRIMARY METRICS
+----------------------------------------------------------------------
+R² (Coefficient of Determination):     0.6588
+Q² (Predictive R²):                     0.6588
+Pearson Correlation (r):                0.8158 (p=2.6263e-84)
+Spearman Correlation (ρ):               0.8007 (p=5.5626e-79)
+Concordance Correlation Coef (CCC):     0.7802
+
+📏 ERROR METRICS
+----------------------------------------------------------------------
+RMSE (Root Mean Squared Error):         0.6419
+MSE (Mean Squared Error):               0.4121
+MAE (Mean Absolute Error):              0.4183
+Max Error:                              2.9960
+Mean Bias Error (MBE):                  -0.0407
+SD of Residuals:                        0.6407
+MAPE (Mean Absolute % Error):           6.42%
+
+📈 PREDICTION STATISTICS
+----------------------------------------------------------------------
+Test samples:                           348
+Mean Actual pIC50:                      6.8692 ± 1.0990
+Mean Predicted pIC50:                   6.9099 ± 0.8157
+Range Actual:                           [4.0000, 11.7696]
+Range Predicted:                        [5.0430, 9.6527]
+
+📊 RESIDUAL STATISTICS
+----------------------------------------------------------------------
+Min Residual:                           -2.9960
+Max Residual:                           2.2975
+Mean Residual:                          -0.0407
+Median Residual:                        -0.0688
+Std Residual:                           0.6407
+25th Percentile:                        -0.2361
+75th Percentile:                        0.2477
+
+🎯 PREDICTION ACCURACY THRESHOLDS
+----------------------------------------------------------------------
+✅ Within ±0.5 pIC50:                    255/348 (73.3%)
+✅ Within ±1.0 pIC50:                    311/348 (89.4%)
+✅ Within ±1.5 pIC50:                    333/348 (95.7%)
+======================================================================
